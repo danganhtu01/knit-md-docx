@@ -7,10 +7,10 @@ The Markdown-to-Word converter: the library `rust_knit_md_docx` and its command-
 `knit-md-docx-rs`, a path dependency on `../knit-md-docx-rs/docx-core`
 (see [`Cargo.toml`](Cargo.toml)). How to use it is in [`README.md`](README.md).
 
-**This repository keeps no state of its own.** The pair is one project, and its heartbeat, task
-file and ledger live in the hub: `/srv/GitHub/knit-md-docx-rs/MASTER.md` and
-`/srv/GitHub/knit-md-docx-rs/TODO.csv`. A task for this repository is a row
-there with `knit-md-docx` in its `Repo` cell.
+**This repository keeps no state of its own.** The pair is one project, and its heartbeat
+and task stores live in the hub at `/srv/GitHub/knit-md-docx-rs/MASTER.md`,
+`/srv/GitHub/knit-md-docx-rs/TODO.toml` and `/srv/GitHub/knit-md-docx-rs/TODO_LEDGER.toml`.
+A task for this repository has `knit-md-docx` in its `subproject` field.
 
 ## Commands
 
